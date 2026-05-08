@@ -1,0 +1,8 @@
+{
+  "name": "Nova AI Chatbot",
+  "description": "A futuristic, premium AI chatbot experience with real-time streaming, chat history, and advanced capabilities.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
